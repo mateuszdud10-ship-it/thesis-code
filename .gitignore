@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# Data files (too large for GitHub)
+data/raw/
+*.parquet
+*.npy
+
+# Environment
+.env
+*.env
+
+# Mac junk
+.DS_Store
