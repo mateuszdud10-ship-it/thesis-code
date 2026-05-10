@@ -1,0 +1,28 @@
+# Market data
+yfinance
+pandas-market-calendars
+
+# Data manipulation
+pandas
+numpy
+pyarrow
+
+# NLP and embeddings
+sentence-transformers
+transformers
+torch
+
+# Statistics
+statsmodels
+scipy
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
+plotly
+
+# Utilities
+tqdm
+openpyxl
+jupyter
