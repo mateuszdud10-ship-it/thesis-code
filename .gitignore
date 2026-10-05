@@ -15,3 +15,6 @@ data/raw/
 
 # Mac junk
 .DS_Store
+
+# Embedding cache from 04b (about 270 MB, recreate by running 04b)
+data/embeddings_cache/
