@@ -1,0 +1,10 @@
+,losses,gains
+days,669.0,839.0
+mean size (%),0.863,0.801
+median size (%),0.556,0.609
+sd,1.064,0.837
+largest (%),11.589,8.673
+days > 2%,64.0,49.0
+days > 3%,27.0,16.0
+share of total size in COVID (%),11.567,4.03
+share of days > 3% in COVID (%),37.037,31.25

@@ -1,0 +1,7 @@
+emotion,shock size (%),day0 VAR,day0 LP,max |diff| days 1-10,VAR peak day,LP peak day,days VAR inside LP band (of 11)
+fear,1.196,0.064,0.064,0.011,2,2,11
+anticipation,1.196,-0.028,-0.028,0.007,2,10,11
+anger,1.195,0.077,0.077,0.013,1,1,11
+sadness,1.196,0.048,0.048,0.007,1,1,11
+surprise,1.196,-0.044,-0.044,0.007,0,7,11
+happy,1.194,-0.093,-0.093,0.006,1,1,11
