@@ -1,0 +1,6 @@
+,dev top-1 %,"corr with v2 (fear, anger, happy)",series,market -> index (p<0.05),index -> SPY/VIX after VIX level (p<0.05),asymmetry with expected sign (p<0.05),series with an expected sign
+v2 (AI anchors),47.0,,6,6,0,3,5
+Human 120,34.0,0.892814830680572,6,6,0,5,5
+"Human 1,000",42.0,0.8678638049082373,6,6,0,5,5
+NRC lexicon,30.0,0.19399251063574344,6,0,1,1,5
+FinBERT sentiment,,,2,2,0,1,2
