@@ -26,7 +26,6 @@ Code for my Master's thesis at Solvay Brussels School (ULB): how discrete emotio
 
 - Raw Reddit posts, because of Reddit's terms of use.
 - The embedding cache (about 270 MB). Rebuild it by running notebook 04b.
-- The NRC and Loughran-McDonald lexicons (licence). Download them from their official websites into `data/external/`. (Delete this line if you keep the files in the repo.)
 
 ## Release
 
